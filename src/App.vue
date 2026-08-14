@@ -1,11 +1,57 @@
-<script setup></script>
+<script setup>
+import { ref } from "vue";
+
+const nuevaTarea = ref("");
+
+const tareas = ref([]);
+
+function agregarTarea() {
+  if (nuevaTarea.value.trim() === "") {
+    return;
+  }
+
+  tareas.value.push({
+    texto: nuevaTarea.value,
+    completada: false
+  });
+
+  nuevaTarea.value = "";
+}
+
+function eliminarTarea(indice) {
+  tareas.value.splice(indice, 1);
+}
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
-</template>
+  <main>
+    <h1>Mi To-Do List</h1>
 
-<style scoped></style>
+    <input
+      v-model="nuevaTarea"
+      type="text"
+      placeholder="Escribe una tarea..."
+    />
+
+    <button @click="agregarTarea">
+      Agregar
+    </button>
+
+    <ul>
+      <li v-for="(tarea, indice) in tareas" :key="indice">
+        <input
+          v-model="tarea.completada"
+          type="checkbox"
+        />
+
+        <span>
+          {{ tarea.texto }}
+        </span>
+
+        <button @click="eliminarTarea(indice)">
+          Eliminar
+        </button>
+      </li>
+    </ul>
+  </main>
+</template>
