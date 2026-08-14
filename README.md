@@ -1,38 +1,55 @@
-# .
+# Gestión de Citas
 
-This template should help get you started developing with Vue 3 in Vite.
+Aplicación web desarrollada con **Vue.js** para la administración de citas de clientes.
 
-## Recommended IDE Setup
+## Descripción
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Este proyecto tiene como objetivo desarrollar una aplicación para gestionar citas de clientes de forma sencilla y organizada.
 
-## Recommended Browser Setup
+La aplicación está planteada para incluir:
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+* Autenticación de usuarios.
+* Diferentes roles de usuario.
+* Gestión de citas.
+* Formularios.
+* Consumo de una API REST.
+* Panel administrativo.
+* Posibilidad de ampliar el sistema posteriormente.
 
-## Customize configuration
+## Tecnologías
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+* **Vue.js 3**
+* **Vite**
+* **JavaScript**
+* **HTML5**
+* **CSS3**
 
-## Project Setup
+## Instalación
 
-```sh
+Clonar el repositorio:
+
+```bash
+git clone https://github.com/Silder10/Vue.js.git
+```
+
+Entrar al proyecto:
+
+```bash
+cd Vue.js
+```
+
+Instalar las dependencias:
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Iniciar el servidor de desarrollo:
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+## Autores
 
-```sh
-npm run build
-```
+**Silder Nieto y Jesús Bautista**
