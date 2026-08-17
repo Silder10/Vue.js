@@ -1,0 +1,571 @@
+/* =====================================================
+   ESTILOS GENERALES
+   ===================================================== */
+
+/*
+  Aplicamos box-sizing a todos los elementos
+  para que padding y border no alteren
+  el tamaño esperado de los elementos.
+*/
+* {
+    box-sizing: border-box;
+}
+
+/*
+  Estilos básicos de toda la aplicación.
+*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #1e293b;
+}
+
+/*
+  Los botones y campos utilizan
+  la misma fuente del documento.
+*/
+button,
+input {
+    font: inherit;
+}
+
+/*
+  Todos los botones muestran el cursor
+  de selección.
+*/
+button {
+    cursor: pointer;
+}
+
+/* =====================================================
+   NAVBAR
+   ===================================================== */
+
+.navbar {
+    min-height: 70px;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.logo span {
+    color: #6366f1;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    padding: 8px 12px;
+    color: #64748b;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.nav-links a:hover {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.nav-links button {
+    border: none;
+    background: transparent;
+    color: #ef4444;
+}
+
+/* =====================================================
+   LOGIN
+   ===================================================== */
+
+.login-page {
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+
+    padding: 35px;
+
+    background: white;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.login-card .logo {
+    text-align: center;
+    font-size: 32px;
+}
+
+.login-description {
+    margin-top: 8px;
+    margin-bottom: 30px;
+
+    text-align: center;
+    color: #64748b;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.login-card label {
+    margin-top: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.login-card input {
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+
+    outline: none;
+}
+
+.login-card input:focus {
+    border-color: #6366f1;
+}
+
+.login-card button {
+    margin-top: 15px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #6366f1;
+    color: white;
+    font-weight: bold;
+}
+
+.login-card button:hover {
+    background: #4f46e5;
+}
+
+.error {
+    margin-top: 15px;
+    color: #dc2626;
+    text-align: center;
+}
+
+.demo-users {
+    margin-top: 25px;
+    padding: 15px;
+
+    background: #f8fafc;
+    border-radius: 10px;
+
+    font-size: 13px;
+    color: #64748b;
+}
+
+.demo-users p {
+    margin-top: 0;
+    font-weight: bold;
+}
+
+.demo-users span {
+    display: block;
+    margin-top: 5px;
+}
+
+/* =====================================================
+   PÁGINAS
+   ===================================================== */
+
+.page {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+    padding: 40px 25px;
+}
+
+.page-header {
+    margin-bottom: 30px;
+}
+
+.page-header p {
+    margin: 0 0 5px;
+    color: #6366f1;
+    font-weight: bold;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.page-header span {
+    display: block;
+    margin-top: 8px;
+    color: #64748b;
+}
+
+/* =====================================================
+   TARJETAS DE ESTADÍSTICAS
+   ===================================================== */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    padding: 22px;
+
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.stat-title {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #64748b;
+    font-size: 14px;
+}
+
+.stat-value {
+    font-size: 30px;
+}
+
+/* =====================================================
+   PANELES
+   ===================================================== */
+
+.panel {
+    margin-bottom: 25px;
+    padding: 25px;
+
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+}
+
+.panel h2 {
+    margin-top: 0;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    margin-bottom: 5px;
+}
+
+.section-title p {
+    margin: 0;
+    color: #64748b;
+}
+
+/* =====================================================
+   CITAS
+   ===================================================== */
+
+.appointment {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.appointment:last-child {
+    border-bottom: none;
+}
+
+.appointment p {
+    margin: 5px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.status {
+    padding: 7px 10px;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status.pendiente {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status.confirmada {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status.completada {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.appointment-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input {
+    padding: 11px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #6366f1;
+}
+
+.primary-button {
+    grid-column: 1 / -1;
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #6366f1;
+    color: white;
+    font-weight: bold;
+}
+
+.primary-button:hover {
+    background: #4f46e5;
+}
+
+.appointments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.appointment-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 17px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.appointment-info h3 {
+    margin: 0 0 5px;
+}
+
+.appointment-info p {
+    margin: 0 0 5px;
+    color: #64748b;
+}
+
+.appointment-info small {
+    color: #64748b;
+}
+
+.appointment-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.delete-button {
+    padding: 8px;
+
+    border: none;
+    background: transparent;
+
+    border-radius: 8px;
+}
+
+.delete-button:hover {
+    background: #fee2e2;
+}
+
+/* =====================================================
+   TO-DO LIST
+   ===================================================== */
+
+.todo-header {
+    margin-bottom: 20px;
+}
+
+.todo-header h2 {
+    margin-bottom: 5px;
+}
+
+.todo-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+.todo-form {
+    display: flex;
+    gap: 10px;
+
+    margin-bottom: 20px;
+}
+
+.todo-form input {
+    flex: 1;
+
+    padding: 11px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    outline: none;
+}
+
+.todo-form input:focus {
+    border-color: #6366f1;
+}
+
+.todo-form button {
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #6366f1;
+    color: white;
+}
+
+.todo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+}
+
+.todo-item label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.completed {
+    color: #94a3b8;
+    text-decoration: line-through;
+}
+
+/* =====================================================
+   ESTADO VACÍO
+   ===================================================== */
+
+.empty {
+    padding: 35px;
+
+    text-align: center;
+    color: #64748b;
+}
+
+.empty-icon {
+    font-size: 30px;
+}
+
+.empty h2 {
+    color: #1e293b;
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        gap: 2px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment-form {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment-card {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .appointment-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
