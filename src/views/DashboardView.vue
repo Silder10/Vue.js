@@ -67,9 +67,22 @@ const completadas = computed(() => {
           Hola, {{ usuario.nombre }} 👋
         </h1>
 
-        <span>
-          Rol: {{ usuario.rol }}
-        </span>
+        <div
+          class="dashboard-role"
+          :class="usuario.rol"
+        >
+          <span>
+            Modo:
+          </span>
+
+          <strong>
+            {{
+              usuario.rol === "admin"
+                ? "Administrador"
+                : "Cliente"
+            }}
+          </strong>
+        </div>
       </div>
     </header>
 
